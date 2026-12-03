@@ -6,7 +6,7 @@ description: "Como o Zenith coleta, usa e protege os seus dados."
 
 # Política de Privacidade — Zenith
 
-**Última atualização:** 31 de outubro de 2026
+**Última atualização:** 3 de dezembro de 2026
 **Aplicativo:** Zenith (`com.zenith.app.zenith`)
 
 ---
@@ -14,29 +14,28 @@ description: "Como o Zenith coleta, usa e protege os seus dados."
 ## 1. Quem somos
 
 O Zenith é um aplicativo de acompanhamento de saúde, treino e alimentação,
-desenvolvido e operado por **Rogério Mota Marques**, inscrito
-no **CPF 032.138.043-63**.
+desenvolvido e operado por **Rogério Mota Marques**.
 
-Para efeito da Lei Geral de Proteção de Dados (Lei 13.709/2018, a **LGPD**),
-somos o **controlador** dos seus dados: é a gente que decide o que é coletado e
-para quê.
+Para efeito da Lei Geral de Proteção de Dados (Lei 13.709/2018, a **LGPD**), o
+**controlador** dos seus dados é **Rogério Mota Marques**: é quem decide o que é
+coletado e para quê.
 
-**Contato para qualquer assunto de privacidade:**
-**zenithassistente@gmail.com**.
+**Responsável e contato para qualquer assunto de privacidade:**
+**Rogério Mota Marques** — **zenithassistente@gmail.com**.
 
 ---
 
 ## 2. O que o Zenith coleta
 
-Só existe uma forma de entrar no app: **sua conta Google**. O Zenith não cria
-nem pede senha.
+Você entra no Zenith com a sua **conta Google** ou, no iPhone, também com a
+sua **conta Apple** (*Entrar com a Apple*). O Zenith não cria nem pede senha.
 
 ### 2.1 Dados da conta
 
 | Dado | De onde vem |
 |---|---|
-| Nome | Da sua conta Google, no momento em que você entra |
-| E-mail | Da sua conta Google |
+| Nome | Da sua conta Google ou Apple, no momento em que você entra |
+| E-mail | Da sua conta Google ou Apple. Se, ao entrar com a Apple, você escolher **ocultar o e-mail**, a Apple nos passa um endereço de repasse no lugar do seu, e é só ele que fica guardado |
 
 Usamos os dois para identificar você e para ligar seus dados à sua conta. Nada
 mais.
@@ -56,16 +55,21 @@ mais.
   circunferências (pescoço, ombros, peito, braços, antebraços, cintura,
   quadril, coxas e panturrilhas).
 - **Sono:** horário de dormir e de acordar, duração, qualidade e sonecas — que
-  você registra, ou que vêm do seu relógio pelo **Health Connect**, se você
-  permitir (veja logo abaixo).
+  você registra, ou que vêm do **Health Connect** (Android) ou do **app Saúde**
+  (iPhone), se você permitir (veja logo abaixo).
 - **Água:** quanto e a que horas você bebeu.
 - **Suplementos:** o que você toma, a dose, o horário e se tomou.
 - **Treinos:** exercícios, séries, repetições, carga, duração e sessões
   concluídas.
-- **Passos:** lidos do **Health Connect**, se você permitir (veja logo abaixo).
+- **Passos:** lidos do **Health Connect** (Android) ou do **app Saúde**
+  (iPhone), se você permitir (veja logo abaixo).
 - **Batimentos cardíacos e oxigenação:** medidos com a **câmera do aparelho**,
   encostando o dedo na lente. A imagem não é guardada nem enviada para lugar
-  nenhum — o aparelho lê a variação de cor e devolve o número.
+  nenhum — o aparelho lê a variação de cor e devolve o número. **No iPhone**,
+  se você permitir, o Zenith também traz do **app Saúde**, uma vez por dia, a
+  sua **frequência cardíaca de repouso**, o número que a Apple já calcula (com
+  um relógio que grave batimentos no app Saúde). No Android, os batimentos vêm
+  só da câmera.
 - **Refeições:** o que você comeu, quando, e as calorias, proteínas,
   carboidratos e gorduras.
 
@@ -76,7 +80,7 @@ biométrico de identificação** entram nessa conta — o avatar não reconhece
 ninguém e não serve para identificar você. O que fica guardado são as **medidas**
 listadas acima; a figura é desenhada no seu aparelho a partir delas.
 
-#### Health Connect: passos e sono
+#### Health Connect (Android): passos e sono
 
 O Health Connect é o local do Android onde os aplicativos de saúde do seu
 celular e do seu relógio guardam o que medem. Com a sua permissão, o Zenith lê
@@ -90,10 +94,10 @@ Health Connect:
   tiver anotado aquela noite à mão, passa a valer a do relógio — e você ainda
   pode ajustar ou descartar.
 - **Para onde vai:** o total de passos e as noites de sono de cada dia são
-  gravados na sua conta, no nosso banco de dados
-  (Supabase, seção 4), e entram, junto com os seus outros números, nas
-  análises da inteligência artificial que escreve seus relatórios e seu plano
-  (seções 4 e 9). Nenhum outro dado do Health Connect é lido.
+  gravados na sua conta, no nosso banco de dados (Supabase, seção 4), e entram,
+  junto com os seus outros números, nas análises da inteligência artificial
+  (seção 4, "Seus dados de saúde e a inteligência artificial"). Nenhum outro
+  dado do Health Connect é lido.
 - **Quando:** só com o Zenith aberto. Ele não lê o Health Connect em segundo
   plano.
 - **Você controla:** a permissão é pedida dentro do app, cada tipo pode ser
@@ -106,6 +110,32 @@ Health Connect:
   Permissões do Health Connect**, incluindo os requisitos de **Uso Limitado**:
   esses dados não são vendidos, não são usados para publicidade e só servem
   para o próprio app funcionar e melhorar o que ele mostra para você.
+
+#### App Saúde (iPhone): passos, sono e frequência cardíaca de repouso
+
+O app Saúde é o local do iPhone onde os aplicativos de saúde e o seu relógio
+guardam o que medem (o *HealthKit* da Apple). Com a sua permissão, o Zenith lê
+de lá **três tipos de dado, e só eles** — e só lê, nunca escreve nada no app
+Saúde:
+
+- **Passos:** o total de cada dia, para as mesmas telas do Android.
+- **Sono:** as noites e os cochilos, que entram sozinhos na tela de Sono, do
+  mesmo jeito que no Android.
+- **Frequência cardíaca de repouso:** uma vez por dia, o valor que a Apple
+  calculou, com a hora em que ela o mediu. Aparece na tela de batimentos como
+  "Repouso (app Saúde)".
+- **Para onde vai:** como no Android, esses números são gravados na sua conta,
+  no nosso banco de dados (Supabase, seção 4), e entram nas análises da
+  inteligência artificial (seção 4). Nenhum outro dado do app Saúde é lido.
+- **Quando:** só com o Zenith aberto.
+- **Você controla:** cada tipo é pedido na hora em que você liga a função, na
+  janela da própria Apple, e pode ser aceito ou recusado separadamente. Para
+  retirar a permissão a qualquer momento: **Ajustes › Apps › Saúde › Acesso a
+  Dados e Dispositivos › Zenith**.
+- **O que nunca acontece com os dados do app Saúde:** não são usados para
+  publicidade nem para marketing, não são vendidos, não são passados a
+  corretores de dados e não são guardados no iCloud. Servem só para o próprio
+  app funcionar para você: mostrar sua evolução e escrever as suas análises.
 
 ### 2.4 Prontuário (opcional, e você escolhe se preenche)
 
@@ -134,28 +164,17 @@ Você pode ditar o que comeu, treinou ou dormiu. Quando você faz isso:
   um contador com a duração da gravação e quantos itens foram salvos — de novo,
   por causa do limite diário.
 
-### 2.7 Treino Assistido (recurso premium)
+### 2.7 Assinatura Premium
 
-Durante o treino assistido, o app usa o **microfone** e a **câmera frontal** em
-tempo real para o assistente conseguir corrigir sua execução e contar suas
-repetições enquanto você treina.
+Quando você assina, o pagamento é feito pela loja do seu aparelho: o **Google
+Play**, no Android, e a **App Store**, no iPhone, quando a assinatura estiver
+disponível lá. O Zenith nunca vê o número do seu cartão nem outro dado de
+pagamento. O que o Zenith recebe é o **histórico de compras**: qual plano,
+quando, o valor, se renovou ou foi cancelado, e o número do pedido. Esse
+histórico passa pelo **RevenueCat**, a empresa que confere a assinatura para
+nós (seção 4).
 
-- O vídeo **não aparece na tela**, **não é gravado** e **não é guardado**: as
-  imagens são enviadas quadro a quadro durante a série e descartadas.
-- O áudio também não é gravado.
-- O que sobra depois do treino é o **laudo em texto** que o assistente escreve,
-  ligado àquela sessão de treino.
-- O recurso só liga quando você escolhe ligar, treino a treino.
-
-### 2.8 Assinatura Premium
-
-Quando você assina, o pagamento é feito pelo **Google Play** — o Zenith nunca
-vê o número do seu cartão nem outro dado de pagamento. O que o Zenith recebe é
-o **histórico de compras**: qual plano, quando, o valor, se renovou ou foi
-cancelado, e o número do pedido. Esse histórico passa pelo **RevenueCat**, a
-empresa que confere a assinatura para nós (seção 4).
-
-### 2.9 O que o Zenith NÃO coleta
+### 2.8 O que o Zenith NÃO coleta
 
 - **Não coletamos localização** — nem aproximada, nem precisa.
 - **Não acessamos contatos, agenda, fotos da galeria, SMS nem chamadas.**
@@ -171,8 +190,8 @@ empresa que confere a assinatura para nós (seção 4).
 1. **Fazer o app funcionar:** mostrar sua evolução, seus anéis do dia, seu
    cronograma, sua nota de adesão e seus relatórios.
 2. **Gerar as recomendações da inteligência artificial:** o plano do ciclo de
-   30 dias, os relatórios semanal e mensal, os avisos do dia e a orientação por
-   voz durante o treino.
+   30 dias, a avaliação semanal, o relatório mensal e o Zenith Assistente (que
+   organiza o que você dita).
 3. **Lembretes:** notificações de suplemento e dos marcos do ciclo.
 4. **Segurança:** identificar sua conta e impedir que outra pessoa veja seus
    dados.
@@ -185,11 +204,40 @@ qualquer decisão automatizada que produza efeito jurídico sobre você.
 | Tipo de dado | Base legal |
 |---|---|
 | Conta, perfil, uso do app | **Execução de contrato** (art. 7º, V) — sem eles não há app |
-| Dados de saúde, corpo, sono, prontuário, fotos e voz | **Consentimento específico e destacado** (art. 11, I) |
+| Dados de saúde, corpo, sono, passos, batimentos, prontuário, fotos e voz | **Consentimento específico e destacado** (art. 11, I) |
 | Histórico de compras da assinatura | **Execução de contrato** (art. 7º, V) e, depois da exclusão da conta, **cumprimento de obrigação legal** (art. 7º, II) |
 
-Você dá esse consentimento ao criar a conta e ao aceitar esta política. **Pode
-retirar quando quiser**, excluindo a conta dentro do app (seção 7).
+### Como você dá o consentimento
+
+**Ao entrar no Zenith.** Logo abaixo dos botões de entrar, o app diz: *"Ao
+entrar, você aceita os Termos de Uso e a Política de Privacidade, incluindo o
+uso de IA de terceiros nas análises."* Os dois documentos abrem dali mesmo, e
+entrar é o aceite.
+
+Além disso, **cada fonte de dado de saúde pede a sua própria permissão**: o
+Health Connect e o app Saúde perguntam tipo por tipo (passos, sono,
+batimentos), a câmera e o microfone são pedidos na primeira vez em que você os
+usa, e nenhuma foto ou ditado acontece sem você tocar no botão.
+
+### Como retirar o consentimento
+
+Você pode retirar a qualquer momento, por um destes três caminhos:
+
+1. **Em parte, no próprio aparelho:** desligue a permissão do **Health Connect**
+   (nas configurações dele) ou do **app Saúde** (*Ajustes › Apps › Saúde ›
+   Acesso a Dados e Dispositivos › Zenith*), e deixe de usar a foto e o ditado.
+   A partir daí, nada novo dessas fontes chega ao Zenith.
+2. **Por inteiro, dentro do app:** exclua a conta (seção 7). Tudo é apagado na
+   hora, e nada mais é usado.
+3. **Por e-mail, mantendo a conta:** escreva para
+   **zenithassistente@gmail.com**, do mesmo e-mail com que você entra no Zenith,
+   dizendo quais dados quer apagar (por exemplo: todo o sono, ou todos os
+   batimentos). Apagamos de forma definitiva em até 15 dias, e o resto da conta
+   continua como estava.
+
+⚠️ **Com todas as letras:** enquanto a sua conta existir, o que você registra
+nela entra nas análises da inteligência artificial (seção 4). Hoje o app não
+tem como manter a conta e desligar só a inteligência artificial.
 
 ---
 
@@ -201,26 +249,37 @@ prestam serviço para o app funcionar — o que a LGPD chama de **operadores**:
 | Empresa | O que ela faz para o Zenith | O que ela recebe |
 |---|---|---|
 | **Supabase** | Guarda o banco de dados, cuida da autenticação e roda as funções do servidor | Tudo que está na seção 2, exceto fotos e áudio |
-| **Google** | Login (Google Sign-In) e o pagamento da assinatura (Google Play); quando o Treino Assistido estiver ligado, o assistente de voz e o laudo do treino; pode também escrever o relatório mensal (ver abaixo) | E-mail e nome para o login; a compra, para cobrar; áudio e imagens durante o treino assistido; o exercício e a série do momento; para o relatório mensal, os mesmos dados da linha da OpenAI |
-| **OpenAI** | Lê a foto da refeição e do rótulo, transcreve o áudio ditado, escreve os avisos do dia e, hoje, o plano do ciclo de 30 dias e o relatório mensal | A foto, o áudio, e os seus números de treino, sono, água, alimentação, passos, medidas e o prontuário |
-| **Anthropic** | Pode escrever o plano do ciclo de 30 dias e o relatório mensal (ver abaixo) | Seus números de treino, sono, água, alimentação, passos, medidas e o prontuário |
-| **RevenueCat** | Confere se a sua assinatura está ativa | Um identificador interno da sua conta (não o nome nem o e-mail) e o histórico de compras (seção 2.8) |
+| **Google** | Login (Google Sign-In) e o pagamento da assinatura no Android (Google Play) | E-mail e nome para o login; a compra, para cobrar |
+| **Apple** | Login no iPhone (Entrar com a Apple) e, quando a assinatura estiver disponível lá, o pagamento pela App Store | O pedido de entrada (a Apple nos devolve o nome e o e-mail, ou o e-mail de repasse); a compra, para cobrar |
+| **OpenAI** | Lê a foto da refeição e do rótulo, transcreve o áudio ditado, organiza o que você ditou (Zenith Assistente), escreve a avaliação semanal e, hoje, o plano do ciclo de 30 dias e o relatório mensal | A foto, o áudio, e os seus números de treino, sono, água, alimentação, passos, batimentos, medidas e o prontuário |
+| **Anthropic** | Pode escrever o plano do ciclo de 30 dias e o relatório mensal (ver abaixo) | Seus números de treino, sono, água, alimentação, passos, batimentos, medidas e o prontuário |
+| **RevenueCat** | Confere se a sua assinatura está ativa | Um identificador interno da sua conta (não o nome nem o e-mail) e o histórico de compras (seção 2.7) |
 | **Open Food Facts** | Base pública de alimentos, consultada quando você busca um produto pela marca | O termo que você digitou na busca. Como a consulta sai do seu aparelho, ela também vê o endereço de internet (IP) dele |
 
 **Quem escreve o plano e o relatório pode mudar.** Essas duas tarefas são feitas
-por **uma** das empresas de inteligência artificial da tabela — OpenAI,
-Anthropic ou Google —, e o Zenith pode alternar entre elas para manter o serviço
+por **uma** das duas empresas de inteligência artificial da tabela — OpenAI ou
+Anthropic —, e o Zenith pode alternar entre elas para manter o serviço
 funcionando. Qualquer uma delas recebe exatamente os mesmos dados, descritos
 acima, e nenhuma empresa fora desta tabela recebe.
 
-**Google só com contrato pago.** O plano gratuito da inteligência artificial do
-Google usa o conteúdo enviado para melhorar os produtos dele. Por isso nenhum
-dado seu vai para a inteligência artificial do Google — relatório mensal ou
-Treino Assistido — sem um contrato pago, em que isso não acontece.
+### Seus dados de saúde e a inteligência artificial
 
-**O que vai para a inteligência artificial e o que não vai:** vão os seus
-números e o seu prontuário — porque é isso que faz a recomendação ser sua e não
-genérica. **Não vai o seu nome nem o seu e-mail.**
+As análises do Zenith são escritas por **inteligência artificial de terceiros**:
+a **OpenAI** e a **Anthropic**, as empresas da tabela acima. É isso que a frase
+sob os botões de entrar chama de "IA de terceiros".
+
+- **O que entra nas análises:** seus passos, seu sono e seus batimentos —
+  venham eles do app Saúde, do Health Connect, da câmera ou do que você anotou
+  —, junto com treino, alimentação, água, suplementos, medidas e o prontuário.
+  - A **avaliação semanal** e o **relatório mensal** usam as médias do sono,
+    dos passos e da frequência cardíaca de repouso.
+  - O **plano do ciclo** usa só o seu horário real de dormir e de acordar.
+  - O **Zenith Assistente** usa o sono do dia, para não registrar a mesma noite
+    duas vezes.
+- **O que não entra:** o seu nome e o seu e-mail.
+- **Elas não treinam com os seus dados.** A OpenAI e a Anthropic não usam o que
+  o Zenith envia para treinar os modelos delas, e só guardam esse conteúdo
+  **por até 30 dias, para segurança** (detectar abuso).
 
 Também podemos compartilhar dados quando **a lei ou uma ordem judicial obrigar**.
 
@@ -238,7 +297,7 @@ processam os dados fora do Brasil.
 Ou seja: seus dados de saúde são transferidos internacionalmente. A
 transferência acontece com base no **seu consentimento** (art. 33, VIII) e é
 limitada ao necessário para o app funcionar. Se isso não for aceitável para
-você, não crie a conta — e, se já criou, exclua a conta pela seção 7.
+você, não entre no Zenith — e, se já entrou, exclua a conta pela seção 7.
 
 ---
 
@@ -247,8 +306,8 @@ você, não crie a conta — e, se já criou, exclua a conta pela seção 7.
 - **Enquanto sua conta existir.** O histórico é a razão de ser do app: sem os
   meses anteriores não há evolução para mostrar nem ciclo para comparar.
 - **Quando você exclui a conta**, tudo é apagado do banco na hora — perfil,
-  medidas, treinos, refeições, sono, água, passos, suplementos, ciclos,
-  planos e relatórios.
+  medidas, treinos, refeições, sono, água, passos, batimentos, suplementos,
+  ciclos, planos e relatórios.
 - **A única exceção é o registro das compras da assinatura** (data, plano,
   valor e número do pedido), que a lei manda guardar. Ele fica **sem ligação
   com você**: o identificador da sua conta é apagado dele na exclusão. E
@@ -262,6 +321,8 @@ você, não crie a conta — e, se já criou, exclua a conta pela seção 7.
   quando a conta é excluída, não sobra cópia sua guardada em lugar nenhum — a
   exclusão é definitiva no mesmo instante.
 - Fotos e áudios não têm prazo porque **não são guardados** (seções 2.5 e 2.6).
+- Nas empresas de inteligência artificial, o conteúdo fica **até 30 dias**, só
+  para segurança (seção 4).
 
 ---
 
@@ -269,11 +330,13 @@ você, não crie a conta — e, se já criou, exclua a conta pela seção 7.
 
 A LGPD (art. 18) te dá o direito de confirmar que tratamos seus dados, acessar,
 corrigir, pedir a exclusão, pedir a portabilidade, saber com quem
-compartilhamos e retirar o consentimento.
+compartilhamos e retirar o consentimento (seção 3, "Como retirar o
+consentimento").
 
 ### Excluir a conta e todos os dados — dentro do app
 
-**Menu → Ajustes → Conta → Excluir conta.**
+Na tela inicial, toque na **sua foto** (canto superior esquerdo) **→ Conta →
+Excluir conta**.
 
 A exclusão é imediata e definitiva, e por isso o app pede que você **digite a
 confirmação** — não é um toque só, de propósito.
@@ -296,7 +359,7 @@ dias.
   (HTTPS/TLS).
 - As chaves das empresas de inteligência artificial ficam **no servidor**, nunca
   dentro do aplicativo.
-- O login é só pela sua conta Google: o app não cria nem pede senha.
+- O login é só pela sua conta Google ou Apple: o app não cria nem pede senha.
 - O aplicativo não entra no backup automático do Android nem é copiado na
   transferência para um celular novo: a sessão e as preferências ficam só no
   aparelho em que você entrou.
@@ -309,8 +372,9 @@ causar risco ou dano relevante, **avisamos você e a ANPD**, como a lei manda
 
 ## 9. Inteligência artificial — o que você precisa saber
 
-O Zenith usa inteligência artificial para montar planos, escrever relatórios e
-orientar o treino. **São recomendações geradas por computador. Elas erram.**
+O Zenith usa inteligência artificial de terceiros (seção 4) para montar planos e
+escrever avaliações e relatórios. **São recomendações geradas por computador.
+Elas erram.**
 
 O Zenith **não é um serviço médico**, não faz diagnóstico e não substitui
 médico, nutricionista ou profissional de educação física. Antes de mudar dieta
@@ -332,14 +396,16 @@ excluída.
 ## 11. Mudanças nesta política
 
 Se algo mudar de forma relevante — um dado novo, um serviço novo — atualizamos
-esta página e a data lá em cima. Mudança que exija consentimento novo será
-pedida dentro do app.
+esta página e a data lá em cima. A versão que vale é sempre a desta página.
+**Quando a mudança exigir um consentimento novo** (por exemplo, uma empresa nova
+recebendo dado de saúde), ele será pedido dentro do app **antes** de o dado ser
+usado do jeito novo.
 
 ---
 
 ## 12. Contato
 
-**zenithassistente@gmail.com**
+**Rogério Mota Marques** — **zenithassistente@gmail.com**
 
 Você também pode reclamar diretamente à **Autoridade Nacional de Proteção de
 Dados (ANPD)**: https://www.gov.br/anpd

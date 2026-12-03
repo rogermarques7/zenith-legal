@@ -6,19 +6,21 @@ description: "As regras de uso do aplicativo Zenith."
 
 # Termos de Uso — Zenith
 
-**Última atualização:** 31 de outubro de 2026
+**Última atualização:** 3 de dezembro de 2026
 **Aplicativo:** Zenith (`com.zenith.app.zenith`)
 
 ---
 
 ## 1. O acordo
 
-Ao criar uma conta e usar o Zenith, você concorda com estes Termos e com a
-[Política de Privacidade](politica_de_privacidade.md). Se não concordar com
-alguma parte, não use o app.
+**Ao entrar no Zenith, você concorda com estes Termos e com a
+[Política de Privacidade](politica_de_privacidade.md), incluindo o uso de
+inteligência artificial de terceiros nas análises.** É o que diz a frase logo
+abaixo dos botões de entrar, de onde os dois documentos abrem. Se não concordar
+com alguma parte, não entre e não use o app.
 
-O Zenith é operado por **Rogério Mota Marques**,
-**CPF 032.138.043-63**, contato **zenithassistente@gmail.com**.
+O Zenith é operado por **Rogério Mota Marques**, contato
+**zenithassistente@gmail.com**.
 
 ---
 
@@ -38,6 +40,16 @@ artificial**.
   educação física;
 - não deve ser usado em emergência. Se você está passando mal, procure
   atendimento médico.
+
+### Inteligência artificial de terceiros
+
+O plano do ciclo, a avaliação semanal, o relatório mensal, a leitura das fotos
+e o Zenith Assistente são feitos por **inteligência artificial de outras
+empresas** — hoje a **OpenAI** e a **Anthropic**. Elas recebem os seus números
+(treino, alimentação, sono, passos, batimentos, medidas e o prontuário), **sem
+o seu nome e sem o seu e-mail**, e não os usam para treinar os modelos delas. O
+que cada uma recebe, e por quanto tempo, está na Política de Privacidade
+(seção 4).
 
 **As recomendações são geradas por computador e podem estar erradas.** Um plano
 de treino, uma meta de calorias ou uma leitura de batimentos do app são ponto de
@@ -82,8 +94,13 @@ composição corporal (como bioimpedância ou DEXA), que é outra coisa.
 
 ## 3. Sua conta
 
-- A entrada é pela sua **conta Google**. Você é responsável por manter essa
+- A entrada é pela sua **conta Google** ou, no iPhone, também pela sua
+  **conta Apple** (*Entrar com a Apple*). Você é responsável por manter essa
   conta segura.
+- Se, ao entrar com a Apple, você escolher **ocultar o e-mail**, a Apple nos
+  passa um endereço de repasse, e é por ele que falamos com você. Ao nos
+  escrever (seção 13), diga na mensagem que entrou com a Apple e ocultou o
+  e-mail.
 - Uma pessoa, uma conta. Não empreste, não venda e não compartilhe.
 - Você precisa ter **16 anos ou mais** para usar o
   Zenith.
@@ -146,19 +163,20 @@ autorização.
 
 - Podemos melhorar, mudar ou remover funções. Se uma mudança for relevante,
   avisamos dentro do app.
-- O Zenith depende de serviços de terceiros (Supabase, Google, OpenAI,
+- O Zenith depende de serviços de terceiros (Supabase, Google, Apple, OpenAI,
   Anthropic). Quando um deles fica fora do ar, parte do app para junto —
   principalmente as funções de inteligência artificial.
 - Não prometemos disponibilidade ininterrupta nem ausência de erros.
 
 ---
 
-## 8. Recursos pagos (quando houver)
+## 8. Recursos pagos
 
-O Zenith tem recursos **Premium**. Quando a assinatura estiver disponível:
+O Zenith tem recursos **Premium**, por assinatura:
 
-- a cobrança é feita pela loja do seu aparelho (Google Play ou App Store), nas
-  condições mostradas na hora da compra;
+- a cobrança é feita pela loja do seu aparelho, nas condições mostradas na hora
+  da compra: o **Google Play**, no Android, e a **App Store**, no iPhone, quando
+  a assinatura estiver disponível lá;
 - a renovação é automática até você cancelar, e o cancelamento se faz na própria
   loja;
 - reembolso segue a política da loja;
@@ -168,8 +186,8 @@ O Zenith tem recursos **Premium**. Quando a assinatura estiver disponível:
   com a gente pelo e-mail de contato;
 - cancelar mantém sua conta e seus dados — o que muda são os recursos Premium.
 
-Enquanto não houver cobrança dentro do app, nada nesta seção gera obrigação de
-pagamento.
+No iPhone, enquanto a assinatura não estiver disponível na App Store, nada
+nesta seção gera cobrança lá.
 
 ---
 
@@ -191,8 +209,10 @@ você.
 
 ## 10. Encerramento
 
-- **Você pode encerrar quando quiser:** *Menu → Ajustes → Conta → Excluir
-  conta*. A exclusão apaga seus dados, é imediata e não tem volta.
+- **Você pode encerrar quando quiser:** na tela inicial, toque na *sua foto →
+  Conta → Excluir conta*. A exclusão apaga seus dados, é imediata e não tem
+  volta. Excluir a conta **não cancela a assinatura**: ela se cancela na loja
+  onde foi feita.
 - **Nós podemos encerrar** uma conta que descumpra estes Termos, avisando por
   e-mail quando for possível.
 
@@ -216,4 +236,4 @@ direito do consumidor de escolher o foro do seu domicílio.
 
 ## 13. Contato
 
-**zenithassistente@gmail.com**
+**Rogério Mota Marques** — **zenithassistente@gmail.com**

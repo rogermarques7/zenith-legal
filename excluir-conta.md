@@ -6,7 +6,7 @@ description: "Como apagar sua conta do Zenith e todos os seus dados."
 
 # Excluir sua conta do Zenith
 
-**Última atualização:** 31 de outubro de 2026
+**Última atualização:** 3 de dezembro de 2026
 **Aplicativo:** Zenith (`com.zenith.app.zenith`)
 
 ---
@@ -27,7 +27,8 @@ A exclusão acontece na hora, e não tem volta.
 
 Escreva para **zenithassistente@gmail.com** com o assunto
 **"Excluir minha conta"**, do **mesmo e-mail que você usou para entrar no
-Zenith** — é assim que confirmamos que a conta é sua.
+Zenith** — é assim que confirmamos que a conta é sua. Se você entrou com a
+Apple e escolheu ocultar o e-mail, diga isso na mensagem.
 
 Respondemos em até **15 dias**, que é o prazo que a LGPD dá.
 
@@ -40,7 +41,7 @@ Tudo o que estava ligado à sua conta, de uma vez:
 - perfil, foto e dados de cadastro;
 - medidas do corpo e histórico de evolução;
 - treinos, séries e cargas;
-- refeições, água, sono e suplementos;
+- refeições, água, sono, passos, batimentos e suplementos;
 - ciclos, planos e relatórios gerados pela inteligência artificial;
 - o seu prontuário e as suas preferências.
 
@@ -92,7 +93,6 @@ banco de dados que usamos hoje não mantém cópias de segurança automáticas.
 
 - **Excluir a conta não cancela uma assinatura**, se você tiver uma. Assinatura
   de aplicativo se cancela na loja onde foi comprada (Google Play ou App Store).
-  Hoje o Zenith não cobra nada dentro do app.
 - **Sair do app não é excluir a conta.** O botão *Sair* só encerra a sessão
   neste aparelho; seus dados continuam lá quando você voltar.
 
