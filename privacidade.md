@@ -6,7 +6,7 @@ description: "Como o Zenith coleta, usa e protege os seus dados."
 
 # Política de Privacidade — Zenith
 
-**Última atualização:** 3 de dezembro de 2026
+**Última atualização:** 8 de dezembro de 2026
 **Aplicativo:** Zenith (`com.zenith.app.zenith`)
 
 ---
@@ -94,10 +94,11 @@ Health Connect:
   tiver anotado aquela noite à mão, passa a valer a do relógio — e você ainda
   pode ajustar ou descartar.
 - **Para onde vai:** o total de passos e as noites de sono de cada dia são
-  gravados na sua conta, no nosso banco de dados (Supabase, seção 4), e entram,
-  junto com os seus outros números, nas análises da inteligência artificial
-  (seção 4, "Seus dados de saúde e a inteligência artificial"). Nenhum outro
-  dado do Health Connect é lido.
+  gravados na sua conta, no nosso banco de dados (Supabase, seção 4), e
+  aparecem no app. **Se você permitir**, também entram nas análises da
+  inteligência artificial: na hora de conectar, o app pergunta (seção 4, "Seus
+  dados de saúde e a inteligência artificial"). Nenhum outro dado do Health
+  Connect é lido.
 - **Quando:** só com o Zenith aberto. Ele não lê o Health Connect em segundo
   plano.
 - **Você controla:** a permissão é pedida dentro do app, cada tipo pode ser
@@ -125,8 +126,9 @@ Saúde:
   calculou, com a hora em que ela o mediu. Aparece na tela de batimentos como
   "Repouso (app Saúde)".
 - **Para onde vai:** como no Android, esses números são gravados na sua conta,
-  no nosso banco de dados (Supabase, seção 4), e entram nas análises da
-  inteligência artificial (seção 4). Nenhum outro dado do app Saúde é lido.
+  no nosso banco de dados (Supabase, seção 4), e aparecem no app. **Se você
+  permitir**, também entram nas análises da inteligência artificial: na hora de
+  conectar, o app pergunta (seção 4). Nenhum outro dado do app Saúde é lido.
 - **Quando:** só com o Zenith aberto.
 - **Você controla:** cada tipo é pedido na hora em que você liga a função, na
   janela da própria Apple, e pode ser aceito ou recusado separadamente. Para
@@ -135,7 +137,8 @@ Saúde:
 - **O que nunca acontece com os dados do app Saúde:** não são usados para
   publicidade nem para marketing, não são vendidos, não são passados a
   corretores de dados e não são guardados no iCloud. Servem só para o próprio
-  app funcionar para você: mostrar sua evolução e escrever as suas análises.
+  app funcionar para você: mostrar sua evolução e, se você permitir, escrever
+  as suas análises.
 
 ### 2.4 Prontuário (opcional, e você escolhe se preenche)
 
@@ -219,25 +222,41 @@ Health Connect e o app Saúde perguntam tipo por tipo (passos, sono,
 batimentos), a câmera e o microfone são pedidos na primeira vez em que você os
 usa, e nenhuma foto ou ditado acontece sem você tocar no botão.
 
+**E o app Saúde e o Health Connect têm uma pergunta só deles.** Quando você os
+conecta, antes de qualquer dado entrar, o Zenith pergunta: *"Usar nas
+avaliações e no Plano IA?"*. Com **"Usar na IA"**, seus passos, seu sono e
+seus batimentos de lá entram nas análises (seção 4). Com **"Não usar"**, eles
+ficam guardados e aparecem no app, mas ficam fora das avaliações e do Plano IA.
+
 ### Como retirar o consentimento
 
-Você pode retirar a qualquer momento, por um destes três caminhos:
+Você pode retirar a qualquer momento, por um destes quatro caminhos:
 
-1. **Em parte, no próprio aparelho:** desligue a permissão do **Health Connect**
+1. **Só para o app Saúde ou o Health Connect, sem perder nada:** na tela
+   inicial, toque na **sua foto** (canto superior esquerdo) **→ Preferências**
+   e desligue **"Usar dados do Saúde na IA"** (no Android, **"Usar dados do
+   Health Connect na IA"**). A partir da próxima avaliação e do próximo Plano
+   IA, esses dados deixam de ser enviados à inteligência artificial. Eles
+   continuam no app, do mesmo jeito, e dá para religar ali mesmo. O que já foi
+   usado antes não tem como voltar.
+2. **Em parte, no próprio aparelho:** desligue a permissão do **Health Connect**
    (nas configurações dele) ou do **app Saúde** (*Ajustes › Apps › Saúde ›
    Acesso a Dados e Dispositivos › Zenith*), e deixe de usar a foto e o ditado.
    A partir daí, nada novo dessas fontes chega ao Zenith.
-2. **Por inteiro, dentro do app:** exclua a conta (seção 7). Tudo é apagado na
+3. **Por inteiro, dentro do app:** exclua a conta (seção 7). Tudo é apagado na
    hora, e nada mais é usado.
-3. **Por e-mail, mantendo a conta:** escreva para
+4. **Por e-mail, mantendo a conta:** escreva para
    **zenithassistente@gmail.com**, do mesmo e-mail com que você entra no Zenith,
    dizendo quais dados quer apagar (por exemplo: todo o sono, ou todos os
    batimentos). Apagamos de forma definitiva em até 15 dias, e o resto da conta
    continua como estava.
 
-⚠️ **Com todas as letras:** enquanto a sua conta existir, o que você registra
-nela entra nas análises da inteligência artificial (seção 4). Hoje o app não
-tem como manter a conta e desligar só a inteligência artificial.
+⚠️ **Com todas as letras:** a chave do caminho 1 desliga só o que vem do app
+Saúde e do Health Connect. Todo o resto que você registra na conta (treino,
+alimentação, água, suplementos, sono anotado, batimentos medidos pela câmera,
+medidas e prontuário) entra nas análises da inteligência artificial enquanto a
+conta existir (seção 4). Hoje o app não tem como manter a conta e desligar a
+inteligência artificial inteira.
 
 ---
 
@@ -251,8 +270,8 @@ prestam serviço para o app funcionar — o que a LGPD chama de **operadores**:
 | **Supabase** | Guarda o banco de dados, cuida da autenticação e roda as funções do servidor | Tudo que está na seção 2, exceto fotos e áudio |
 | **Google** | Login (Google Sign-In) e o pagamento da assinatura no Android (Google Play) | E-mail e nome para o login; a compra, para cobrar |
 | **Apple** | Login no iPhone (Entrar com a Apple) e, quando a assinatura estiver disponível lá, o pagamento pela App Store | O pedido de entrada (a Apple nos devolve o nome e o e-mail, ou o e-mail de repasse); a compra, para cobrar |
-| **OpenAI** | Lê a foto da refeição e do rótulo, transcreve o áudio ditado, organiza o que você ditou (Zenith Assistente), escreve a avaliação semanal e, hoje, o plano do ciclo de 30 dias e o relatório mensal | A foto, o áudio, e os seus números de treino, sono, água, alimentação, passos, batimentos, medidas e o prontuário |
-| **Anthropic** | Pode escrever o plano do ciclo de 30 dias e o relatório mensal (ver abaixo) | Seus números de treino, sono, água, alimentação, passos, batimentos, medidas e o prontuário |
+| **OpenAI** | Lê a foto da refeição e do rótulo, transcreve o áudio ditado, organiza o que você ditou (Zenith Assistente), escreve a avaliação semanal e, hoje, o plano do ciclo de 30 dias e o relatório mensal | A foto, o áudio, e os seus números de treino, sono, água, alimentação, passos, batimentos, medidas e o prontuário (os do app Saúde e do Health Connect só se você permitir; ver abaixo) |
+| **Anthropic** | Pode escrever o plano do ciclo de 30 dias e o relatório mensal (ver abaixo) | Seus números de treino, sono, água, alimentação, passos, batimentos, medidas e o prontuário (os do app Saúde e do Health Connect só se você permitir; ver abaixo) |
 | **RevenueCat** | Confere se a sua assinatura está ativa | Um identificador interno da sua conta (não o nome nem o e-mail) e o histórico de compras (seção 2.7) |
 | **Open Food Facts** | Base pública de alimentos, consultada quando você busca um produto pela marca | O termo que você digitou na busca. Como a consulta sai do seu aparelho, ela também vê o endereço de internet (IP) dele |
 
@@ -268,14 +287,24 @@ As análises do Zenith são escritas por **inteligência artificial de terceiros
 a **OpenAI** e a **Anthropic**, as empresas da tabela acima. É isso que a frase
 sob os botões de entrar chama de "IA de terceiros".
 
-- **O que entra nas análises:** seus passos, seu sono e seus batimentos —
-  venham eles do app Saúde, do Health Connect, da câmera ou do que você anotou
-  —, junto com treino, alimentação, água, suplementos, medidas e o prontuário.
+- **O que entra nas análises:** treino, alimentação, água, suplementos,
+  medidas, o prontuário, o sono que você anota e os batimentos medidos pela
+  câmera. E, **se você escolheu "Usar na IA"** ao conectar o app Saúde ou o
+  Health Connect, também os passos, o sono e os batimentos que vêm de lá (no
+  iPhone, a frequência cardíaca de repouso do app Saúde).
   - A **avaliação semanal** e o **relatório mensal** usam as médias do sono,
     dos passos e da frequência cardíaca de repouso.
-  - O **plano do ciclo** usa só o seu horário real de dormir e de acordar.
-  - O **Zenith Assistente** usa o sono do dia, para não registrar a mesma noite
-    duas vezes.
+  - O **Plano IA** (o plano do ciclo) usa, do sono, só o seu horário real de
+    dormir e de acordar. Não usa passos nem batimentos.
+  - O **Zenith Assistente**, quando você dita, recebe as horas e a qualidade da
+    noite de hoje que já estiver registrada, para não registrar a mesma noite
+    duas vezes. Isso vale qualquer que seja a origem da noite, inclusive o app
+    Saúde ou o Health Connect.
+- **Se você escolheu "Não usar"** (ou desligou a chave em Preferências), ficam
+  fora da avaliação semanal, do relatório mensal e do Plano IA: todos os
+  passos, o sono e os batimentos vindos do app Saúde ou do Health Connect, os
+  batimentos de antes e depois do treino e as horas de sono dos ciclos
+  anteriores. A avaliação feita assim avisa, no fim, que não usou esses dados.
 - **O que não entra:** o seu nome e o seu e-mail.
 - **Elas não treinam com os seus dados.** A OpenAI e a Anthropic não usam o que
   o Zenith envia para treinar os modelos delas, e só guardam esse conteúdo

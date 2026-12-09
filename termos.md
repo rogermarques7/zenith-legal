@@ -6,7 +6,7 @@ description: "As regras de uso do aplicativo Zenith."
 
 # Termos de Uso — Zenith
 
-**Última atualização:** 3 de dezembro de 2026
+**Última atualização:** 8 de dezembro de 2026
 **Aplicativo:** Zenith (`com.zenith.app.zenith`)
 
 ---
@@ -47,9 +47,12 @@ O plano do ciclo, a avaliação semanal, o relatório mensal, a leitura das foto
 e o Zenith Assistente são feitos por **inteligência artificial de outras
 empresas** — hoje a **OpenAI** e a **Anthropic**. Elas recebem os seus números
 (treino, alimentação, sono, passos, batimentos, medidas e o prontuário), **sem
-o seu nome e sem o seu e-mail**, e não os usam para treinar os modelos delas. O
-que cada uma recebe, e por quanto tempo, está na Política de Privacidade
-(seção 4).
+o seu nome e sem o seu e-mail**, e não os usam para treinar os modelos delas.
+Os passos, o sono e os batimentos que vêm do **app Saúde** (iPhone) ou do
+**Health Connect** (Android) só entram nas avaliações e no Plano IA **se você
+permitir**: o app pergunta ao conectar, e dá para mudar quando quiser em
+Preferências. O que cada uma recebe, e por quanto tempo, está na Política de
+Privacidade (seção 4).
 
 **As recomendações são geradas por computador e podem estar erradas.** Um plano
 de treino, uma meta de calorias ou uma leitura de batimentos do app são ponto de
