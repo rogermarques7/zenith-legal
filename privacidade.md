@@ -298,13 +298,14 @@ sob os botões de entrar chama de "IA de terceiros".
     dormir e de acordar. Não usa passos nem batimentos.
   - O **Zenith Assistente**, quando você dita, recebe as horas e a qualidade da
     noite de hoje que já estiver registrada, para não registrar a mesma noite
-    duas vezes. Isso vale qualquer que seja a origem da noite, inclusive o app
-    Saúde ou o Health Connect.
+    duas vezes.
 - **Se você escolheu "Não usar"** (ou desligou a chave em Preferências), ficam
   fora da avaliação semanal, do relatório mensal e do Plano IA: todos os
   passos, o sono e os batimentos vindos do app Saúde ou do Health Connect, os
   batimentos de antes e depois do treino e as horas de sono dos ciclos
   anteriores. A avaliação feita assim avisa, no fim, que não usou esses dados.
+  E, se a noite de hoje veio do app Saúde ou do Health Connect, o Zenith
+  Assistente fica sabendo só que ela existe, sem as horas nem a qualidade.
 - **O que não entra:** o seu nome e o seu e-mail.
 - **Elas não treinam com os seus dados.** A OpenAI e a Anthropic não usam o que
   o Zenith envia para treinar os modelos delas, e só guardam esse conteúdo
